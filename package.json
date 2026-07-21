@@ -1,0 +1,47 @@
+{
+  "name": "fanegastos",
+  "version": "0.0.1",
+  "description": "FaneGastos - control de gastos mensuales",
+  "productName": "FaneGastos",
+  "author": "Mauricio",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "quasar dev",
+    "build": "quasar build",
+    "postinstall": "quasar prepare --silent",
+    "dev:android": "quasar dev -m capacitor -T android",
+    "build:android": "quasar build -m capacitor -T android",
+    "cap:sync": "cd src-capacitor && npx cap sync android",
+    "cap:open": "cd src-capacitor && npx cap open android",
+    "icons": "node scripts/generate-web-icons.mjs && npx @capacitor/assets generate --android --androidProject src-capacitor/android --assetPath resources --iconBackgroundColor #000000 --iconBackgroundColorDark #000000 --splashBackgroundColor #000000 --splashBackgroundColorDark #000000"
+  },
+  "dependencies": {
+    "@capacitor/core": "^8.4.2",
+    "@quasar/extras": "^2.0.0",
+    "pinia": "^3.0.1",
+    "quasar": "^2.21.1",
+    "vue": "^3.5.22",
+    "vue-router": "^5.0.6",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@quasar/app-vite": "^3.0.0",
+    "autoprefixer": "^10.4.27",
+    "postcss": "^8.5.8",
+    "sharp": "^0.35.3"
+  },
+  "keywords": [
+    "quasar",
+    "quasar-app",
+    "quasar-cli",
+    "quasar-app-vite",
+    "vite",
+    "vue",
+    "vuejs"
+  ],
+  "engines": {
+    "node": ">= 26 || ^24 || ^22.12"
+  }
+}

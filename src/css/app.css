@@ -1,0 +1,123 @@
+/* FaneGastos design tokens — paleta teal + arena (sin azul Quasar) */
+
+:root {
+  --fg-primary: #1b7a6e;
+  --fg-primary-rgb: 27, 122, 110;
+  --fg-primary-soft: #e6f3f1;
+  --fg-accent: #e07a3d;
+  --fg-accent-soft: #fdeedf;
+  --fg-ink: #1c1917;
+  --fg-muted: #78716c;
+  --fg-border: rgba(28, 25, 23, 0.1);
+  --fg-surface: #f5f0eb;
+  --fg-card: #ffffff;
+  --fg-success: #2f9e7b;
+  --fg-danger: #d64545;
+  --fg-warning: #e5a54b;
+  --fg-radius: 16px;
+  --fg-radius-sm: 10px;
+  --fg-shadow: 0 8px 24px rgba(28, 25, 23, 0.08);
+  --fg-font: 'DM Sans', 'Segoe UI', Roboto, sans-serif;
+  --fg-bottom-nav: 64px;
+  color-scheme: light;
+}
+
+body.body--dark {
+  --fg-primary: #2dd4bf;
+  --fg-primary-rgb: 45, 212, 191;
+  --fg-primary-soft: #134e4a;
+  --fg-accent: #fb923c;
+  --fg-accent-soft: #431407;
+  --fg-ink: #fafaf9;
+  --fg-muted: #a8a29e;
+  --fg-border: rgba(250, 250, 249, 0.12);
+  --fg-surface: #0c0a09;
+  --fg-card: #1c1917;
+  --fg-success: #34d399;
+  --fg-danger: #fb7185;
+  --fg-warning: #fbbf24;
+  --fg-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+
+html,
+body,
+#q-app {
+  min-height: 100%;
+  font-family: var(--fg-font);
+  background: var(--fg-surface);
+  color: var(--fg-ink);
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.fg-page {
+  padding: 16px 16px calc(var(--fg-bottom-nav) + 24px);
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.fg-card {
+  background: var(--fg-card);
+  border: 1px solid var(--fg-border);
+  border-radius: var(--fg-radius);
+  box-shadow: var(--fg-shadow);
+  padding: 16px;
+}
+
+.fg-title {
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  margin: 0 0 4px;
+}
+
+.fg-subtitle {
+  color: var(--fg-muted);
+  font-size: 0.92rem;
+  margin: 0;
+}
+
+.fg-section-title {
+  font-size: 0.95rem;
+  font-weight: 650;
+  margin: 0 0 10px;
+}
+
+.fg-fade-enter-active,
+.fg-fade-leave-active {
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.fg-fade-enter-from,
+.fg-fade-leave-to {
+  opacity: 0;
+  transform: translateY(6px);
+}
+
+.q-header {
+  background: var(--fg-card) !important;
+  color: var(--fg-ink) !important;
+  border-bottom: 1px solid var(--fg-border);
+}
+
+.q-footer {
+  background: var(--fg-card) !important;
+  color: var(--fg-ink) !important;
+  border-top: 1px solid var(--fg-border);
+}
+
+.q-btn.fg-primary {
+  background: var(--fg-primary);
+  color: #fff;
+}
+
+@media (min-width: 900px) {
+  .fg-page {
+    padding-bottom: 32px;
+  }
+}
